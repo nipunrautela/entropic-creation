@@ -1,6 +1,7 @@
 {
   "name": "entropic-creation",
   "displayName": "Entropic Creation",
-  "description": "A curated marketplace for AI coding agent plugins.",
+  "description": "A curated marketplace for reusable AI agent skills and plugins across domains.",
+  "skills": [],
   "plugins": []
 }
